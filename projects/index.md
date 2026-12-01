@@ -2,7 +2,7 @@
 title: Projects
 nav:
   order: 2
-  tooltip: Ongoing studies and collaborations
+  tooltip: Ongoing Studies and Collaborations
 ---
 
 # {% include icon.html icon="fa-solid fa-wrench" %}Projects
